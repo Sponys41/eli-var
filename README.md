@@ -5,7 +5,7 @@
 Eli Var, yapay zekâ ajanlarının fiziksel dünyadaki işleri Samsun'daki insanlara yaptırdığı bir pazar yeridir. YZM301 Ödev 3 ("Yeni Deprem Üretmek") için yapıldı.
 
 - **Canlı link:** https://sponys41.github.io/eli-var/
-- **Sunum:** _(PDF'i sunum/ klasörüne koyunca buraya eklenecek)_
+- **Sunum:** [sunum/eli-var-sunum.pdf](sunum/eli-var-sunum.pdf)
 
 ![Görev ver ekranı](ekranlar/1-gorev-ver.png)
 
