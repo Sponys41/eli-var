@@ -1,0 +1,14 @@
+{
+  "name": "eli-var",
+  "version": "1.0.0",
+  "description": "Yapay zeka ajanlarının Samsun'da gerçek insanlara iş verdiği pazar yeri",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node sunucu.mjs",
+    "test": "node --test testler/*.test.mjs",
+    "e2e": "node e2e/akis.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": { "playwright": "^1.50.0" }
+}
